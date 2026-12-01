@@ -11,36 +11,36 @@ proxies:
 - client-fingerprint: chrome
   name: 11|🇭🇰 香港|@ripaojiedian
   network: ws
-  port: 1891
-  server: 216.236.51.44
-  servername: senflarelink-node-71i.pages.dev
+  port: 8443
+  server: 43.255.156.18
+  servername: senflarelink-node-8f0f7s.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-71i.pages.dev
+      Host: senflarelink-node-8f0f7s.pages.dev
     path: /
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 11|🇭🇰 香港3|@ripaojiedian
+  name: 11,12|香港3|@ripaojiedian
   network: tcp
-  port: 28418
+  port: 443
   reality-opts:
-    public-key: mfxE6lW_fuPZKWtrySdTx9HOh0vtX3-7aMiYDCh2YCA
-    short-id: ddd21e20
-  server: 38.207.172.59
-  servername: op.gg
+    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
+    short-id: ffd2b2c83602c884
+  server: 107.149.82.48
+  servername: www.17173.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
-  uuid: e6552569-97ce-430c-a324-53ad1c546e05
+  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
 - client-fingerprint: chrome
   flow: ''
   name: 12|香港|@ripaojiedian

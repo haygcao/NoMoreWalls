@@ -1,27 +1,4 @@
 proxies:
-- name: 8,9|10@oneclickvpnkeys
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  port: 443
-  server: 135.126.21.107
-  sni: de2-balance.rezproffx.ru
-  tls: false
-  type: hysteria2
-- name: 8|🇺🇸139909 | Telegram = t.me/SOS...
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  port: 443
-  server: 54.213.89.22
-  skip-cert-verify: true
-  sni: vk.com
-  tls: false
-  type: hysteria2
-- name: 9|🇺🇸US-🚀@VPNine1
-  password: bwh-hy2-9f4a7c2e8b1d6053
-  port: 443
-  server: 176.122.147.114
-  skip-cert-verify: true
-  sni: mingabc.duckdns.org
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 11|🇺🇸 美国1|@ripaojiedian
   network: ws
@@ -82,6 +59,22 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 11,12|美国3|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  server: 137.175.6.15
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
 - client-fingerprint: chrome
   flow: ''
   name: 12|美国1|@ripaojiedian
