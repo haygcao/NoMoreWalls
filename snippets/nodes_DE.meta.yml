@@ -1,12 +1,4 @@
 proxies:
-- name: 9|🇩🇪DE-🚀@VPNine1
-  password: 5fae7807-ade8-487e-94b5-7e4030c26b0f
-  port: 443
-  server: 94.249.225.71
-  skip-cert-verify: true
-  sni: nl2.nuvoryxdata.com
-  tls: false
-  type: hysteria2
 - name: 13|DE_speednode_0003
   password: None
   port: 443
