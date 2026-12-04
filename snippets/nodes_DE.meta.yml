@@ -1,12 +1,4 @@
 proxies:
-- name: 8|🇩🇪 1@exclavevpn
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  port: 443
-  server: node.codyplus.app
-  skip-cert-verify: true
-  sni: node.unlocknet.store
-  tls: false
-  type: hysteria2
 - name: 13|DE_speednode_0003
   password: None
   port: 443
