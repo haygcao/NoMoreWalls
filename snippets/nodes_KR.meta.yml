@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 10,11|韩国|@ripaojiedian
+  name: 11,12|韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -16,7 +16,7 @@ proxies:
   udp: true
   uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
 - auth: LYJ3SvPxkqdHy1HvgeJcPfFU
-  name: 10,11|韩国2|@ripaojiedian
+  name: 11,12|韩国2|@ripaojiedian
   password: LYJ3SvPxkqdHy1HvgeJcPfFU
   port: 443
   server: kd1.kr.fastline0927.com

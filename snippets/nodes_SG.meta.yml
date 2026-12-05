@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 10,11|新加坡|@ripaojiedian
+  name: 11,12|新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -16,7 +16,7 @@ proxies:
   udp: true
   uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
 - auth: UTMHi2CdZDhmWKEeBcdL9r3q
-  name: 10,11|新加坡2|@ripaojiedian
+  name: 11,12|新加坡2|@ripaojiedian
   password: UTMHi2CdZDhmWKEeBcdL9r3q
   port: 443
   server: 156.59.254.122
