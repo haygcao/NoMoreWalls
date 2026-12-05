@@ -442,25 +442,6 @@ proxies:
   server: 202.50.253.18
   type: ss
   udp: true
-- name: 10|🇺🇸 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  server: 172.233.142.149
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
 - name: 10|🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
@@ -469,66 +450,6 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- flow: xtls-rprx-vision
-  name: 10,11|香港1|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.67
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 3c986496-0031-48fb-a2dd-8242be04f2c0
-- flow: xtls-rprx-vision
-  name: 10,11|香港3|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
-    short-id: ffd2b2c83602c884
-  server: 107.149.82.48
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 3a424eaf-1f63-4a85-8caf-a903fbb88c22
-- flow: xtls-rprx-vision
-  name: 10,11|日本|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.2.17
-  servername: www.52pk.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: dcbed588-dbd7-4d93-b529-4eea00aaf6cd
-- flow: xtls-rprx-vision
-  name: 10,11|日本1|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.14
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
 - name: 10|🇯🇵 日本2|@ripaojiedian
   network: ws
   port: 443
@@ -567,51 +488,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- flow: xtls-rprx-vision
-  name: 10,11|韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.16
-  servername: www.52pk.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
-- flow: xtls-rprx-vision
-  name: 10,11|新加坡|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  server: 107.149.188.186
-  servername: www.52pk.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-- flow: xtls-rprx-vision
-  name: 10,11|台湾4|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  server: 104.192.82.14
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6c42fef6-9438-4d14-84f0-8937e30cd00c
 - name: 10|🇺🇸 美国3|@ripaojiedian
   network: ws
   port: 443
@@ -631,25 +507,161 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 10|🇺🇸 美国4|@ripaojiedian
-  network: ws
-  port: 443
+- flow: xtls-rprx-vision
+  name: 10,11|香港|@ripaojiedian
+  network: tcp
+  port: 20000
   reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
-  server: 172.233.139.212
-  servername: itunes.apple.com
+    public-key: FJSgf63ieakASGl03gZbFtB1pHVG8okvjw-pn-PxTQY
+    short-id: c41d95f02d4d56df
+  server: 106.52.219.230
+  servername: www.apple.com
   skip-cert-verify: true
   tfo: false
-  tls: true
+  tls: false
   type: vless
   udp: true
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
+  uuid: d1c0feb6-2823-40cd-a86c-e3ed55e73ff2
+- flow: xtls-rprx-vision
+  name: 10,11|香港1|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QWNeFVmJBxtOl64IBIAY5o1ism_k7QxxIFvxo3ogoRg
+    short-id: ad9b6a66314311a0
+  server: 103.234.53.85
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 6495846c-991c-4e99-a555-da4f06599c4b
+- flow: xtls-rprx-vision
+  name: 10,11|台湾5|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  server: sky1.tw.fastline0927.com
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+- auth: YlijfGmWucFyK7CWFSvhzNw9
+  name: 10,11|台湾4|@ripaojiedian
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  port: 443
+  server: sky1.tw.fastline0927.com
+  skip-cert-verify: true
+  sni: sky1.tw.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- flow: xtls-rprx-vision
+  name: 10,11|美国2|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: J17gXd889eT4F0SQQZ03PFP6OTkok-2JPILHjKYkbAI
+    short-id: 82d7f9442034245c
+  server: 143.203.81.123
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 777a3ec8-ace1-4bc2-a904-f1151718a2f9
+- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  name: 10,11|美国|@ripaojiedian
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  port: 443
+  server: 143.203.81.124
+  skip-cert-verify: true
+  sni: us1.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- flow: xtls-rprx-vision
+  name: 10,11|韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
+    short-id: 0a8811f9c2090394
+  server: kd1.kr.fastline0927.com
+  servername: erp.earsheen.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
+- auth: LYJ3SvPxkqdHy1HvgeJcPfFU
+  name: 10,11|韩国2|@ripaojiedian
+  password: LYJ3SvPxkqdHy1HvgeJcPfFU
+  port: 443
+  server: kd1.kr.fastline0927.com
+  skip-cert-verify: true
+  sni: kd1.kr.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- flow: xtls-rprx-vision
+  name: 10,11|日本|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+  server: se1.jp.fastline0927.com
+  servername: www.hhgaa.cc
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+- auth: h_JYIv3UPQtWnndOyzshsUNJ
+  name: 10,11|日本1|@ripaojiedian
+  password: h_JYIv3UPQtWnndOyzshsUNJ
+  port: 443
+  server: cn2.jp.fastline0927.com
+  skip-cert-verify: true
+  sni: cn2.jp.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
+- flow: xtls-rprx-vision
+  name: 10,11|新加坡|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 0ff63cqYj-fTKZIwTYYiDecJe94zck8C-eNozU_MtSY
+    short-id: d52e40c2a77db5ce
+  server: 156.59.254.122
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 35c12d8c-1bcd-48b1-a0fa-fa49e2bea388
+- auth: UTMHi2CdZDhmWKEeBcdL9r3q
+  name: 10,11|新加坡2|@ripaojiedian
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  port: 443
+  server: 156.59.254.122
+  skip-cert-verify: true
+  sni: sg.zen.fastline0927.com
+  tls: false
+  type: hysteria2
+  udp: true
 - flow: ''
   name: 11|日本3|@ripaojiedian
   network: ws
@@ -678,22 +690,6 @@ proxies:
   tls: false
   type: vless
   uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
-  name: 11|美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  server: 172.233.142.149
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -742,22 +738,6 @@ proxies:
   tls: false
   type: vless
   uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
-  name: 11|美国4|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
-  server: 172.233.139.212
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
   ws-opts:
     headers:
       Host: itunes.apple.com
