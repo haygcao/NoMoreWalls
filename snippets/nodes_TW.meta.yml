@@ -1,13 +1,4 @@
 proxies:
-- name: 8|🇹🇼237762 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 88cf97ba4f9d4f05f51eda4b551424c7
-  password: 528960151dfb61782dc3b2181dbf572340df6fd233c2a143
-  port: 32443
-  server: 69.8.139.88
-  sni: tw.cyh777.top
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 11|🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
