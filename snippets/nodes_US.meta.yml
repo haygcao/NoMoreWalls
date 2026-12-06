@@ -39,29 +39,13 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
+- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
   name: 11,12|美国2|@ripaojiedian
-  network: tcp
+  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
   port: 443
-  reality-opts:
-    public-key: J17gXd889eT4F0SQQZ03PFP6OTkok-2JPILHjKYkbAI
-    short-id: 82d7f9442034245c
-  server: 143.203.81.123
-  servername: www.apple.com
+  server: ra1.us.fastinterbf.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 777a3ec8-ace1-4bc2-a904-f1151718a2f9
-- auth: RZFRJEdyQQ3JKgYhzhXjhuX1
-  name: 11,12|美国|@ripaojiedian
-  password: RZFRJEdyQQ3JKgYhzhXjhuX1
-  port: 443
-  server: 143.203.81.124
-  skip-cert-verify: true
-  sni: us1.fastline0927.com
+  sni: ra1.us.fastinterbf.com
   tls: false
   type: hysteria2
   udp: true

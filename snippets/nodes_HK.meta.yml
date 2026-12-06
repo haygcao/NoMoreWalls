@@ -12,31 +12,15 @@ proxies:
   flow: xtls-rprx-vision
   name: 11,12|香港|@ripaojiedian
   network: tcp
-  port: 20000
-  reality-opts:
-    public-key: FJSgf63ieakASGl03gZbFtB1pHVG8okvjw-pn-PxTQY
-    short-id: c41d95f02d4d56df
-  server: 106.52.219.230
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: d1c0feb6-2823-40cd-a86c-e3ed55e73ff2
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 11,12|香港1|@ripaojiedian
-  network: tcp
   port: 443
   reality-opts:
-    public-key: QWNeFVmJBxtOl64IBIAY5o1ism_k7QxxIFvxo3ogoRg
-    short-id: ad9b6a66314311a0
-  server: 103.234.53.85
-  servername: www.apple.com
+    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
+    short-id: f31ed813a822380e
+  server: 103.103.245.195
+  servername: www.vollcloud.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 6495846c-991c-4e99-a555-da4f06599c4b
+  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
