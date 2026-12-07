@@ -8,19 +8,11 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 11,12|香港|@ripaojiedian
-  network: tcp
+- name: 11|🇭🇰 香港|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
-    short-id: f31ed813a822380e
-  server: 103.103.245.195
-  servername: www.vollcloud.com
+  server: hk002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: hk002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b

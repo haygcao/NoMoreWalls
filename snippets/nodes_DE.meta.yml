@@ -1,4 +1,12 @@
 proxies:
+- name: 11|🇩🇪 德国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: de004.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
 - name: 13|DE_speednode_0003
   password: None
   port: 443

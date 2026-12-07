@@ -55,15 +55,21 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  name: 11,12|美国2|@ripaojiedian
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
+- name: 11|🇺🇸 美国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: ra1.us.fastinterbf.com
+  server: us014.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: ra1.us.fastinterbf.com
-  tls: false
-  type: hysteria2
+  sni: us014.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
+- name: 11|🇺🇸 美国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: us010.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: us010.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
 - client-fingerprint: chrome
   flow: ''

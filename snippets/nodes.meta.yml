@@ -615,170 +615,61 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- flow: xtls-rprx-vision
-  name: 11,12|香港|@ripaojiedian
-  network: tcp
+- name: 11|🇩🇪 德国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: Nt_InxIol1BtTXG8wLPCwITwkLJmNGCguzhp8H6omm0
-    short-id: f31ed813a822380e
-  server: 103.103.245.195
-  servername: www.vollcloud.com
+  server: de004.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: de004.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: 0f5e46f5-195b-4c70-b04d-b2471d715d9b
-- flow: xtls-rprx-vision
-  name: 11,12|台湾1|@ripaojiedian
-  network: tcp
+- name: 11|🇬🇧 英国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
-    short-id: dd15c2dcc096ae67
-  server: sky2.tw.fastline0927.com
-  servername: www.apple.com
+  server: gb002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: gb002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
-- flow: xtls-rprx-vision
-  name: 11,12|台湾5|@ripaojiedian
-  network: tcp
+- name: 11|🇬🇧 英国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
-    short-id: dabd7ab0701e8e66
-  server: xw1.tw.fastline0927.com
-  servername: www.hdtou.com
+  server: gb011.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: gb011.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
-- auth: kmFFq58o-3S3CApfRMdeNjnA
-  name: 11,12|台湾4|@ripaojiedian
-  password: kmFFq58o-3S3CApfRMdeNjnA
+- name: 11|🇸🇬 新加坡|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: sky2.tw.fastline0927.com
+  server: sg001.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: sky2.tw.fastline0927.com
-  tls: false
-  type: hysteria2
+  sni: sg001.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- flow: xtls-rprx-vision
-  name: 11,12|台湾6|@ripaojiedian
-  network: tcp
+- name: 11|🇺🇸 美国2|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
-    short-id: 6421c05faa2eddd7
-  server: se1.tw.fastline0927.com
-  servername: www.apple.com
+  server: us014.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  sni: us014.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-  uuid: 9a5548a6-411f-40b0-884f-546e30771741
-- auth: VY9hhRzFmJB5-lsWGx7BZwop
-  name: 11,12|台湾7|@ripaojiedian
-  password: VY9hhRzFmJB5-lsWGx7BZwop
+- name: 11|🇺🇸 美国|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  server: se1.tw.fastline0927.com
+  server: us010.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  sni: se1.tw.fastline0927.com
-  tls: false
-  type: hysteria2
+  sni: us010.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
-- flow: xtls-rprx-vision
-  name: 11,12|台湾8|@ripaojiedian
-  network: tcp
+- name: 11|🇭🇰 香港|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
-  reality-opts:
-    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
-    short-id: 7dfc093ffd580612
-  server: xw600.tw.fastinterbf.com
-  servername: www.apple.com
+  server: hk002.fjolskylduoryggisverndar.com
   skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
-- auth: APvw2anQUzbMc2SW8xa4dlyC
-  name: 11,12|台湾9|@ripaojiedian
-  password: APvw2anQUzbMc2SW8xa4dlyC
-  port: 443
-  server: xw600.tw.fastinterbf.com
-  skip-cert-verify: true
-  sni: xw600.tw.fastinterbf.com
-  tls: false
-  type: hysteria2
-  udp: true
-- auth: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  name: 11,12|美国2|@ripaojiedian
-  password: Bo9mapZ4CC6Xb4JQyWIWsyoF
-  port: 443
-  server: ra1.us.fastinterbf.com
-  skip-cert-verify: true
-  sni: ra1.us.fastinterbf.com
-  tls: false
-  type: hysteria2
-  udp: true
-- flow: xtls-rprx-vision
-  name: 11,12|马来西亚|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: xHQGSWfxnwfQpiFfGcdj57iLNLx8E-DqLrx7RQ9uaFI
-    short-id: 7a42cb565ee4630a
-  server: 156.59.62.115
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 5deae1c9-3e07-49ad-b71c-41bcd526796d
-- auth: N1_cT1DWTo8QV5q0GckpOynd
-  name: 11,12|马来西亚2|@ripaojiedian
-  password: N1_cT1DWTo8QV5q0GckpOynd
-  port: 443
-  server: 156.59.62.115
-  skip-cert-verify: true
-  sni: my.zen.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- flow: xtls-rprx-vision
-  name: 11,12|韩国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: eae565feb749662c
-  server: se1.kr.fastline0927.com
-  servername: www.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-- auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: 11,12|韩国2|@ripaojiedian
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  port: 443
-  server: se1.kr.fastline0927.com
-  skip-cert-verify: true
-  sni: se1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
+  sni: hk002.fjolskylduoryggisverndar.com
+  type: anytls
   udp: true
 - flow: ''
   name: 12|日本3|@ripaojiedian
