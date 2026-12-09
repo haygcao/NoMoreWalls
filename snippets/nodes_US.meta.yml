@@ -17,16 +17,6 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 9|🇺🇸US-@VPNine1
-  obfs: salamander
-  obfs-password: salamander
-  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
-  port: 8443
-  server: 179.254.186.152
-  skip-cert-verify: true
-  sni: portal-702s5.tokmods.top
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: 11|🇺🇸 美国1|@ripaojiedian
   network: ws
