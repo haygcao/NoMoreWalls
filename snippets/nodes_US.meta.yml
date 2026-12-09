@@ -1,10 +1,30 @@
 proxies:
-- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
+- name: 8,9|@meliproxyy
+  obfs: salamander
+  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: false
+  sni: portal-702s5.tokmods.top
+  tls: false
+  type: hysteria2
+- name: 8|🇺🇸139909 | Telegram = t.me/SOS...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
+  tls: false
+  type: hysteria2
+- name: 9|🇺🇸US-@VPNine1
+  obfs: salamander
+  obfs-password: salamander
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: true
+  sni: portal-702s5.tokmods.top
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -48,6 +68,26 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
+  name: 11|🇺🇸 美国|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  server: 172.235.51.71
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
   flow: ''
   name: 12|美国1|@ripaojiedian
   network: ws
@@ -77,6 +117,23 @@ proxies:
   tls: false
   type: vless
   uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- client-fingerprint: chrome
+  flow: ''
+  name: 12|美国|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  server: 172.235.51.71
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
   ws-opts:
     headers:
       Host: itunes.apple.com

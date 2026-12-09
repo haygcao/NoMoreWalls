@@ -1,20 +1,20 @@
 proxies:
-- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
+- name: 8,9|@meliproxyy
+  obfs: salamander
+  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: false
+  sni: portal-702s5.tokmods.top
+  tls: false
+  type: hysteria2
+- name: 8|🇺🇸139909 | Telegram = t.me/SOS...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
   skip-cert-verify: true
   sni: vk.com
-  tls: false
-  type: hysteria2
-- name: 8|7@exclavevpn
-  obfs: salamander
-  obfs-password: JQEfcJzsnKjSTzXkHTCGpO7Uv7byudo0
-  password: tg_7011805559_kochkodevocka_ix3
-  port: 443
-  server: 194.35.226.195
-  skip-cert-verify: true
-  sni: network-pl.cpay.life
   tls: false
   type: hysteria2
 - name: 9|@OutlineReleasedKey
@@ -24,12 +24,50 @@ proxies:
   skip-cert-verify: false
   tls: false
   type: hysteria2
-- name: 9|🚹97@v2ray_configs_pools
+- name: 9|🇺🇸US-@VPNine1
+  obfs: salamander
+  obfs-password: salamander
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: true
+  sni: portal-702s5.tokmods.top
+  tls: false
+  type: hysteria2
+- name: 9|97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
   server: 108.181.9.242
   skip-cert-verify: true
   sni: iosapps.itunes.apple.com
+  tls: false
+  type: hysteria2
+- name: 9|2@oneclickvpnkeys
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.53
+  sni: us.oneokser.com
+  tls: false
+  type: hysteria2
+- name: 9|🪔3@oneclickvpnkeys
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.56
+  sni: edge1.oneokser.com
+  tls: false
+  type: hysteria2
+- name: 9|🪔5@oneclickvpnkeys
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.59
+  sni: proxy.oneokser.com
+  tls: false
+  type: hysteria2
+- name: 9|🪔7@oneclickvpnkeys
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  port: 443
+  server: 45.139.196.60
+  sni: cache.oneokser.com
   tls: false
   type: hysteria2
 - name: 9|Telegram:@v2rayng3
@@ -52,7 +90,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: '9|@appsooner ا ا '
+- name: 9|@appsooner ا ا ️
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -62,11 +100,12 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #1'
-  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
+- name: 9|KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 48.102.229.114
-  sni: der.substituteme.space
+  server: 3.36.109.24
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: 9|@VPsave
@@ -77,7 +116,7 @@ proxies:
   sni: cn.cremedelamer.com
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #2'
+- name: '9|@OutlineReleasedKey #1'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.163
@@ -86,66 +125,35 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '9|@OutlineReleasedKey #3'
+  name: '9|@OutlineReleasedKey #2'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.190
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #4'
+- name: '9|@OutlineReleasedKey #3'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: 128.254.186.38
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 9|🚹62@oneclickvpnkeys
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: 177.202.65.183
-  skip-cert-verify: true
-  sni: fi.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: 9|🚹73@oneclickvpnkeys
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: fi.alderfield.apruxdomain.xyz
-  sni: fi.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: '9|@OutlineReleasedKey #5'
+- name: '9|@OutlineReleasedKey #4'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: pl.alderfield.apruxdomain.xyz
   sni: pl.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- name: 9|🚹66@oneclickvpnkeys
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
-  sni: se-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
 - alpn:
   - h3
-  name: '9|@OutlineReleasedKey #6'
+  name: '9|@OutlineReleasedKey #5'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: se-reserv.alderfield.apruxdomain.xyz
   skip-cert-verify: false
   sni: se-reserv.alderfield.apruxdomain.xyz
-  tls: false
-  type: hysteria2
-- name: 9|🚹69@oneclickvpnkeys
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  port: 443
-  server: se.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
-  sni: se.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
 - name: 9|️31@oneclickvpnkeys
@@ -159,6 +167,7 @@ proxies:
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
   port: 443
   server: 72.5.43.195
+  skip-cert-verify: true
   sni: buch-3.turbo-tunnel.com
   tls: false
   type: hysteria2
@@ -170,12 +179,11 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: 9|🚹15@oneclickvpnkeys
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-fr-001.fastervpn.world
-  skip-cert-verify: true
-  sni: vpn-fr-001.fastervpn.world
+- name: 9|74@oneclickvpnkeys
+  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
+  port: 25443
+  server: hy2.u-xo.ru
+  sni: hy2.u-xo.ru
   tls: false
   type: hysteria2
 - name: 9|+@Azarakhsh_Proxy+
@@ -186,6 +194,13 @@ proxies:
   server: 179.61.132.96
   skip-cert-verify: true
   sni: 179.61.132.96
+  tls: false
+  type: hysteria2
+- name: '9|@OutlineReleasedKey #6'
+  password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
+  port: 443
+  server: 48.102.130.17
+  sni: de2.substituteme.space
   tls: false
   type: hysteria2
 - name: 9|Telegram@vpnjey
@@ -303,11 +318,14 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 9|🚹11@oneclickvpnkeys
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+- name: 9|🪔12@oneclickvpnkeys
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+  password: capadm258b1ab7
   port: 443
-  server: 31.58.118.183
-  sni: dc1.evilnet.lat
+  server: 95.216.27.15
+  skip-cert-verify: true
+  sni: vpn.local
   tls: false
   type: hysteria2
 - name: '9|@VPsave #2'
@@ -325,21 +343,7 @@ proxies:
   sni: promo.betust.net
   tls: false
   type: hysteria2
-- name: 9|🕹️12@oneclickvpnkeys
-  password: fdffdc6d-5e23-4e7f-9158-45f7a691a1ca
-  port: 443
-  server: 31.59.157.71
-  sni: backup.medic-ml.ru
-  tls: false
-  type: hysteria2
-- name: 9|🕹️7@oneclickvpnkeys
-  password: fdffdc6d-5e23-4e7f-9158-45f7a691a1ca
-  port: 443
-  server: 78.17.215.224
-  sni: ecg.medic-ml.ru
-  tls: false
-  type: hysteria2
-- name: '9|AhmadV2ray '
+- name: 9|AhmadV2ray 🇷
   obfs: salamander
   obfs-password: dh3z8n838utg9hi7
   password: k2y7esks2d8om6bf
@@ -372,7 +376,7 @@ proxies:
 - name: '9|Telegram@vpnjey #9'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vPNJey
+  password: vPNJEy
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -382,7 +386,7 @@ proxies:
 - name: '9|Telegram@vpnjey #11'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJEy
+  password: vPNJey
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -392,7 +396,7 @@ proxies:
 - name: '9|Telegram@vpnjey #13'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpNJey
+  password: vpNJEy
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -402,6 +406,16 @@ proxies:
 - name: '9|Telegram@vpnjey #15'
   obfs: salamander
   obfs-password: Telegram@vpnjey
+  password: vpNJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: '9|Telegram@vpnjey #17'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
   password: vpnJey
   port: 36264
   server: 179.61.138.145
@@ -409,7 +423,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '9|Telegram@vpnjey #16'
+- name: '9|Telegram@vpnjey #18'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpnjey
@@ -554,70 +568,6 @@ proxies:
   sni: de004.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 11|🇬🇧 英国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: gb002.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: gb002.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 11|🇬🇧 英国2|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: gb011.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: gb011.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
-- name: 11|🇭🇰 香港|@ripaojiedian
-  network: ws
-  port: 1891
-  server: 216.236.51.62
-  servername: senflarelink-node-ze0qm5.pages.dev
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
-    path: /
-    v2ray-http-upgrade: false
-- name: 11|🇰🇷 韩国|@ripaojiedian
-  network: ws
-  port: 18245
-  server: 211.219.251.27
-  servername: senflarelink-node-l0zzug.pages.dev
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-l0zzug.pages.dev
-    path: /
-    v2ray-http-upgrade: false
-- name: 11|🇯🇵 日本|@ripaojiedian
-  network: ws
-  port: 443
-  server: 52.197.247.0
-  servername: senflarelink-node-4ov84o.pages.dev
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: /
-    v2ray-http-upgrade: false
 - name: 11,12|台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -627,6 +577,76 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- name: 11|🇯🇵 日本|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- name: 11,12|香港|@ripaojiedian
+  network: tcp
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  port: 27110
+  server: hkff.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: 11|🇭🇰 香港3|@ripaojiedian
+  password: 0324fbc29561
+  port: 443
+  server: 5641sdds.df6h451rh.xin
+  skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  udp: true
+- flow: xtls-rprx-vision
+  name: 11,12|香港1|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.121
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 523e6fa2-9900-416b-b158-8dd2f5b13cdc
+- name: 11|🇺🇸 美国|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  server: 172.235.51.71
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
 - flow: xtls-rprx-vision
   name: 11,12|新加坡|@ripaojiedian
   network: tcp
@@ -641,7 +661,7 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
 - flow: ''
   name: 12|日本3|@ripaojiedian
   network: ws
@@ -723,44 +743,37 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: 12|香港|@ripaojiedian
-  network: ws
-  port: 1891
-  server: 216.236.51.62
-  servername: senflarelink-node-ze0qm5.pages.dev
-  tls: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
-    path: '%2F'
-- flow: ''
-  name: 12|韩国|@ripaojiedian
-  network: ws
-  port: 18245
-  server: 211.219.251.27
-  servername: senflarelink-node-l0zzug.pages.dev
-  tls: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-l0zzug.pages.dev
-    path: '%2F'
-- flow: ''
   name: 12|日本|@ripaojiedian
   network: ws
   port: 443
-  server: 52.197.247.0
-  servername: senflarelink-node-4ov84o.pages.dev
-  tls: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  tls: false
   type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
   ws-opts:
     headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: '%2F'
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
+  name: 12|美国|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  server: 172.235.51.71
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
 - name: 13|BE_speednode_0001
   port: 443
   server: 146.70.123.98
