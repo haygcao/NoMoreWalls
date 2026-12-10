@@ -1,5 +1,11 @@
 proxies:
-- name: 8,9|@meliproxyy
+- name: 8|🇺🇸9@exclavevpn
+  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+  port: 443
+  server: img.chesslore.wiki
+  tls: false
+  type: hysteria2
+- name: 8,9|@V2ray_Alpha 5
   obfs: salamander
   obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
   password: 2c11e026-9a44-47f4-9232-712c7a5288ce
@@ -29,6 +35,18 @@ proxies:
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '9|@ConfigV2RayNG |  #236'
+  obfs: salamander
+  obfs-password: QDubtywIPbBBrO05cbzysuqjcsQf66JE
+  password: 2c11e026-9a44-47f4-9232-712c7a5288ce
+  port: 8443
+  server: 179.254.186.152
+  skip-cert-verify: false
+  sni: portal-702s5.tokmods.top
   tls: false
   type: hysteria2
 - name: 9|97@v2ray_configs_pools
@@ -87,7 +105,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: 9|@appsooner ا ا ️
+- name: '9|@appsooner ا ا '
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -97,6 +115,29 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
+- name: 9|@canfingV2rayNG
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  port: 14443
+  server: nl.angelinavpn.com
+  sni: top8hs.online
+  tls: false
+  type: hysteria2
+- name: 9|🇸SG-@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.179.83.132
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: 9|KR-🚀@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.180.202.251
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - name: '9|@OutlineReleasedKey #2'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
@@ -104,16 +145,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: '9|@OutlineReleasedKey #3'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.190
-  sni: mother-earth.fyi
-  tls: false
-  type: hysteria2
-- name: '9|@OutlineReleasedKey #4'
+- name: '9|@OutlineReleasedKey #3'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: pl.alderfield.apruxdomain.xyz
@@ -122,7 +154,7 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '9|@OutlineReleasedKey #5'
+  name: '9|@OutlineReleasedKey #4'
   password: 96c05d38-f509-4968-8970-4a11918983ec
   port: 443
   server: se-reserv.alderfield.apruxdomain.xyz
@@ -130,19 +162,18 @@ proxies:
   sni: se-reserv.alderfield.apruxdomain.xyz
   tls: false
   type: hysteria2
-- name: 9|️31@oneclickvpnkeys
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  port: 443
-  server: 146.103.102.187
-  sni: docs.blog-forme.ru
-  tls: false
-  type: hysteria2
-- name: 9|@VPsave
+- name: '9|@OutlineReleasedKey #5'
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
   port: 443
   server: 72.5.43.195
   skip-cert-verify: true
   sni: buch-3.turbo-tunnel.com
+  tls: false
+  type: hysteria2
+- name: 9|100@oneclickvpnkeys
+  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
+  port: 443
+  server: buch-3.turbo-tunnel.com
   tls: false
   type: hysteria2
 - name: 9|🚹100@v2ray_configs_pools
@@ -170,7 +201,7 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #7'
+- name: '9|@OutlineReleasedKey #6'
   password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   port: 443
   server: 48.102.130.17
@@ -196,7 +227,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 9|@prrofile_purple | ViP ⚡
+- name: '9|@prrofile_purple | ViP '
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -246,18 +277,21 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 9|️3@oneclickvpnkeys
-  password: ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7
-  port: 8443
-  server: 150.251.142.35
-  sni: speedtestmark.com
+- alpn:
+  - h3
+  fingerprint: chrome
+  name: '9|@canfingV2rayNG #1'
+  password: a8dffcbf-d83e-4711-8694-3a865c39704f
+  port: 444
+  server: ru-mow-01.theunknows.com
+  sni: ru-mow-01.theunknows.com
   tls: false
   type: hysteria2
 - alpn:
   - h2
   - http/1.1
   - h3
-  name: 9|@MigMigVPNSHOP
+  name: 9|@ICV2RAY
   obfs: salamander
   obfs-password: 3o2w8n0teyh0syjs
   password: ai8f50xzr51p6qwn
@@ -297,7 +331,7 @@ proxies:
   sni: vpn.local
   tls: false
   type: hysteria2
-- name: '9|@VPsave #1'
+- name: '9|@OutlineReleasedKey #7'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
@@ -310,6 +344,23 @@ proxies:
   server: 50.7.38.243
   skip-cert-verify: false
   sni: promo.betust.net
+  tls: false
+  type: hysteria2
+- name: 9|📟45@oneclickvpnkeys
+  password: dongtaiwang.com
+  port: 22000
+  server: 62.210.124.146
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
+- alpn:
+  - h3
+  name: '9|@OutlineReleasedKey #9'
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  port: 443
+  server: 66.90.116.144
+  sni: app.streamru30.net
   tls: false
   type: hysteria2
 - name: '9|@confiig_hub #1'
@@ -481,25 +532,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 11|🇯🇵 日本2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
 - name: 11|🇺🇸 美国3|@ripaojiedian
   network: ws
   port: 443
@@ -519,14 +551,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 11|🇩🇪 德国|@ripaojiedian
-  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  port: 443
-  server: de004.fjolskylduoryggisverndar.com
-  skip-cert-verify: true
-  sni: de004.fjolskylduoryggisverndar.com
-  type: anytls
-  udp: true
 - name: 11,12|台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -555,15 +579,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: 11,12|香港|@ripaojiedian
-  network: tcp
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-  port: 27110
-  server: hkff.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - name: 11|🇭🇰 香港3|@ripaojiedian
   password: 0324fbc29561
   port: 443
@@ -572,21 +587,6 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- flow: xtls-rprx-vision
-  name: 11,12|香港1|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.121
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 523e6fa2-9900-416b-b158-8dd2f5b13cdc
 - name: 11|🇺🇸 美国|@ripaojiedian
   network: ws
   port: 443
@@ -607,20 +607,121 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - flow: xtls-rprx-vision
-  name: 11,12|新加坡|@ripaojiedian
+  name: 11,12|香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  server: 107.149.188.123
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.194
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
+  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
+- flow: ''
+  name: 11,12|香港1|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  server: hk01.nube.mirrorspeed.com
+  servername: hk01.nube.mirrorspeed.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+- cipher: aes-256-gcm
+  name: 11|🇯🇵 日本2|@ripaojiedian
+  password: '123456'
+  port: 5555
+  server: 8.216.8.135
+  type: ss
+  udp: true
+- flow: xtls-rprx-vision
+  name: 11,12|韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.46
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
+- flow: xtls-rprx-vision
+  name: 11,12|马来西亚|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
+    short-id: 8bf0455972fa9141
+  server: 104.233.251.148
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+- flow: xtls-rprx-vision
+  name: 11,12|新加坡|@ripaojiedian
+  network: tcp
+  port: 46977
+  reality-opts:
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+    short-id: ''
+  server: 156.245.144.61
+  servername: www.amazon.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 00c97b16-a2a2-4ed8-be63-67ca6a6163d4
+- flow: xtls-rprx-vision
+  name: 11,12|台湾4|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  server: 104.192.82.19
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: c3c288a1-ab2f-4dd5-bd62-a94b21280752
+- name: 11|🇺🇸 美国2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  server: 172.236.241.130
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
 - flow: ''
   name: 12|日本3|@ripaojiedian
   network: ws
@@ -670,22 +771,6 @@ proxies:
       Host: itunes.apple.com
     path: '%2Fws'
 - flow: ''
-  name: 12|日本2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- flow: ''
   name: 12|美国3|@ripaojiedian
   network: ws
   port: 443
@@ -729,6 +814,22 @@ proxies:
   tls: false
   type: vless
   uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
+- flow: ''
+  name: 12|美国2|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  server: 172.236.241.130
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
   ws-opts:
     headers:
       Host: itunes.apple.com
