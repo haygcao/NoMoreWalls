@@ -1,1 +1,9 @@
-proxies: []
+proxies:
+- name: 9|RU-@VPNine1
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.38.181
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
