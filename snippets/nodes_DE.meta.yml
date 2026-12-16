@@ -1,36 +1,4 @@
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 11,12|德国|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  server: 78.47.57.251
-  servername: www.asus.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 11,12|德国2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  server: 91.98.98.152
-  servername: www.asus.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
 - name: 13|DE_speednode_0003
   password: None
   port: 443
