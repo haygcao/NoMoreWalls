@@ -9,7 +9,7 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- name: 8,9|📤41@oneclickvpnkeys
+- name: 8|15@exclavevpn
   obfs: salamander
   obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
   password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
@@ -17,6 +17,13 @@ proxies:
   server: hhhhh.apruxdomain.lol
   skip-cert-verify: true
   sni: hhhhh.apruxdomain.lol
+  tls: false
+  type: hysteria2
+- name: 9|245706 | Telegram = t.me/SOSke...
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: 9|@B2Hub
@@ -35,13 +42,6 @@ proxies:
   server: 108.181.9.242
   skip-cert-verify: true
   sni: iosapps.itunes.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|63@oneclickvpnkeys
-  password: 3eb28e94-7137-4597-9cc1-e54481ca1f52
-  port: 443
-  server: 45.133.210.40
-  sni: hys25.aidating.am
   tls: false
   type: hysteria2
 - name: 9|Telegram:@v2rayng3
@@ -64,7 +64,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: '9|@appsooner ا ا '
+- name: 9|@appsooner ا ا ️
   obfs: salamander
   obfs-password: qrl-03E8Q6JaUlAkOPHXQBwN
   password: 74bec046f0004aa5bc280ecc4ab50465
@@ -130,7 +130,7 @@ proxies:
   sni: us.accuratenetworkchecker.ir
   tls: false
   type: hysteria2
-- name: '9|@prrofile_purple | ViP '
+- name: 9|@prrofile_purple | ViP ⚡
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -176,6 +176,15 @@ proxies:
   server: sync.lvregina.top
   skip-cert-verify: true
   sni: sync.lvregina.top
+  tls: false
+  type: hysteria2
+- name: '9|@VPsave #1'
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
+  password: aa1277571258a76e3274aa6bb30e38aa
+  port: 443
+  server: 48.102.166.185
+  skip-cert-verify: false
   tls: false
   type: hysteria2
 - name: 9|@KAFING_2
@@ -236,7 +245,7 @@ proxies:
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #8'
+- name: 9|245694 | ⚡️Telegram = t.me/SOS...
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
@@ -252,6 +261,13 @@ proxies:
   server: 130.49.161.70
   skip-cert-verify: false
   sni: hy2.aspidnet.xyz
+  tls: false
+  type: hysteria2
+- name: 9|🇺🇸245693 | ⚡️Telegram = t.me/S...
+  password: suAmQS9LlInNq4Wumh-FUF4GGlpgmG_g
+  port: 8443
+  server: 159.223.157.129
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '9|Telegram@vpnjey #6'
@@ -322,6 +338,14 @@ proxies:
   server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 9|245692 | ⚡️Telegram = t.me/SOS...
+  password: zhangyang
+  port: 6443
+  server: 130.61.50.75
+  skip-cert-verify: true
+  sni: 130.61.50.75
   tls: false
   type: hysteria2
 - name: 11|🇯🇵 日本3|@ripaojiedian
