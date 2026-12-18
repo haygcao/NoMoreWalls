@@ -1,5 +1,5 @@
 proxies:
-- name: 7|🇸🇬 16@exclavevpn
+- name: 8|🇸🇬 16@exclavevpn
   obfs: salamander
   obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
   password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
@@ -9,3 +9,19 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 11,12|新加坡|@ripaojiedian
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 178.83.114.88
+  servername: cloudflare.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3

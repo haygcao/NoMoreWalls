@@ -1,5 +1,5 @@
 proxies:
-- name: 10,11|台湾1|@ripaojiedian
+- name: 11,12|台湾1|@ripaojiedian
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -8,25 +8,3 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 10|🇹🇼 台湾4|@ripaojiedian
-  port: 1270
-  server: 136.176.200.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 11|台湾4|@ripaojiedian
-  network: tcp
-  port: '1270'
-  server: 136.176.200.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
