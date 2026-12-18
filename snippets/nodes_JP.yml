@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 11|🇯🇵 日本6|@ripaojiedian
+  name: 10|🇯🇵 日本6|@ripaojiedian
   port: 11371
   server: 82.47.148.33
   servername: xmfhlpy.com
@@ -12,7 +12,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 12|日本6|@ripaojiedian
+  name: 11|日本6|@ripaojiedian
   network: tcp
   port: '11371'
   server: 82.47.148.33
