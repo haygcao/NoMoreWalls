@@ -26,13 +26,6 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: 9|@OutlineReleasedKey
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 91.211.27.231
-  sni: 91.211.27.231
-  tls: false
-  type: hysteria2
 - name: 9|@canfingV2rayNG
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
@@ -86,7 +79,7 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #1'
+- name: 9|@OutlineReleasedKey
   password: FuxeHy2_2026Pass
   port: 443
   server: 38.207.136.9
@@ -116,7 +109,7 @@ proxies:
   sni: us.accuratenetworkchecker.ir
   tls: false
   type: hysteria2
-- name: 9|@vmesskhodam
+- name: 9|configraygan-11
   obfs: salamander
   obfs-password: jf1hn2edhv06cp6p
   password: StableInternet
@@ -166,7 +159,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #2'
+- name: '9|@OutlineReleasedKey #1'
   password: ZdckBHkteo9SFxcbcz7dVPw1
   port: 34433
   server: sync.lvregina.top
@@ -203,7 +196,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #3'
+- name: '9|@OutlineReleasedKey #2'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: 31.58.118.183
@@ -211,13 +204,13 @@ proxies:
   sni: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #4'
+- name: '9|@OutlineReleasedKey #3'
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   port: 443
   server: dc1.evilnet.lat
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #5'
+- name: '9|@OutlineReleasedKey #4'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -226,14 +219,14 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '9|@OutlineReleasedKey #6'
+  name: '9|@OutlineReleasedKey #5'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #7'
+- name: '9|@OutlineReleasedKey #6'
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
