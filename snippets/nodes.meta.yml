@@ -24,6 +24,13 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
+- name: 9|@OutlineReleasedKey
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  sni: 91.211.27.231
+  tls: false
+  type: hysteria2
 - name: '9|@VPsave #1'
   password: 0b396097d052915ef304b40d2bda6a2d
   port: 8443
@@ -136,6 +143,16 @@ proxies:
   skip-cert-verify: false
   tls: false
   type: hysteria2
+- name: 9|@ConfigV2RayNG
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
+  password: b42d90fa667942aebc734d60
+  port: 20000
+  server: 159.13.55.48
+  skip-cert-verify: false
+  sni: hy2-au2.whuiy.xyz
+  tls: false
+  type: hysteria2
 - name: 9|@KAFING_2
   obfs: salamander
   obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
@@ -154,13 +171,6 @@ proxies:
   server: 5.175.249.174
   skip-cert-verify: true
   sni: api.kermanshahi.org
-  tls: false
-  type: hysteria2
-- name: 9|@OutlineReleasedKey
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
   tls: false
   type: hysteria2
 - alpn:
@@ -254,16 +264,6 @@ proxies:
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpNJey
-  port: 36264
-  server: 179.61.138.145
-  skip-cert-verify: true
-  sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: '9|Telegram@vpnjey #20'
-  obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpnJey
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
