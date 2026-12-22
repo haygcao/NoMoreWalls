@@ -1,5 +1,5 @@
 proxies:
-- name: 11,12|香港1|@ripaojiedian
+- name: 10,11|香港1|@ripaojiedian
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
