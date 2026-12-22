@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: 10|🇭🇰 香港|@ripaojiedian
+  name: 11|🇭🇰 香港|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: 56481.df6h451rh.xin
@@ -8,7 +8,7 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- name: 10,11|香港1|@ripaojiedian
+- name: 11,12|香港1|@ripaojiedian
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
@@ -18,7 +18,7 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 10|🇭🇰 香港3|@ripaojiedian
+  name: 11|🇭🇰 香港3|@ripaojiedian
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -28,7 +28,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 10,11|香港2|@ripaojiedian
+  name: 11,12|香港2|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:

@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 10|🇺🇸 美国4|@ripaojiedian
+  name: 11|🇺🇸 美国4|@ripaojiedian
   port: 1270
   server: 82.110.49.17
   servername: xmfhlpy.com
@@ -12,7 +12,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 11|美国4|@ripaojiedian
+  name: 12|美国4|@ripaojiedian
   network: tcp
   port: '1270'
   server: 82.110.49.17
