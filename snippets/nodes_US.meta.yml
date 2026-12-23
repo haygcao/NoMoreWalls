@@ -1,5 +1,5 @@
 proxies:
-- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
+- name: 7|🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -7,18 +7,8 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 9|🇺🇸249181 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
-  password: vpndanger
-  port: 443
-  server: 45.38.19.76
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
-  name: 11|🇺🇸 美国1|@ripaojiedian
+  name: 10|🇺🇸 美国1|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -38,7 +28,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 11|🇺🇸 美国3|@ripaojiedian
+  name: 10|🇺🇸 美国3|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -58,7 +48,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 11|🇺🇸 美国|@ripaojiedian
+  name: 10|🇺🇸 美国|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -78,7 +68,7 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 11|🇺🇸 美国2|@ripaojiedian
+  name: 10|🇺🇸 美国2|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -99,7 +89,7 @@ proxies:
     v2ray-http-upgrade: false
 - alterId: 0
   cipher: auto
-  name: 11|🇺🇸 美国4|@ripaojiedian
+  name: 10|🇺🇸 美国4|@ripaojiedian
   port: 1270
   server: 176.116.35.17
   servername: xmfhlpy.com
@@ -109,7 +99,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 11|🇺🇸 美国5|@ripaojiedian
+  name: 10|🇺🇸 美国5|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 216.122.186.45
@@ -117,7 +107,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: ''
-  name: 12|美国1|@ripaojiedian
+  name: 11|美国1|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -134,7 +124,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 12|美国3|@ripaojiedian
+  name: 11|美国3|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -151,7 +141,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 12|美国|@ripaojiedian
+  name: 11|美国|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -168,7 +158,7 @@ proxies:
     path: '%2Fws'
 - client-fingerprint: chrome
   flow: ''
-  name: 12|美国2|@ripaojiedian
+  name: 11|美国2|@ripaojiedian
   network: ws
   port: 443
   reality-opts:
@@ -185,7 +175,7 @@ proxies:
     path: '%2Fws'
 - alterId: 0
   cipher: auto
-  name: 12|美国4|@ripaojiedian
+  name: 11|美国4|@ripaojiedian
   network: tcp
   port: '1270'
   server: 176.116.35.17
@@ -193,7 +183,7 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 13|US_speednode_0027
+- name: 12|US_speednode_0027
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true

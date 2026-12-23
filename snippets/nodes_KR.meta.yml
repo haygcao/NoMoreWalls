@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 11,12|韩国|@ripaojiedian
+  name: 10,11|韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
