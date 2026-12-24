@@ -60,7 +60,7 @@ vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?sni=itunes.apple
 vmess://eyJ2IjogIjIiLCAicHMiOiAiMTJ8576O5Zu9NHxAcmlwYW9qaWVkaWFuIiwgImFkZCI6ICIxNzYuMTE2LjM1LjE3IiwgInBvcnQiOiAiMTI3MCIsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIn0=
 ss://c3M6Ly9ZV1Z6TFRJMU5pMW5ZMjA2V2xKd1oyRkNaVWQ0ZEVWT1NWaG5kbWh3YTFwQ1MzbzVSMjVYVWxNeVpGbGplRGxQSzJFeWFYZE9ORDA=@216.122.186.45:19999#12%7C%E7%BE%8E%E5%9B%BD5%7C%40ripaojiedian
 vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?allowInsecure=0&sni=swdist.apple.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#13%7CTW_speednode_0026
-anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com#%E5%8F%B0%E6%B9%BE3%7C%40ripaojiedian
-anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com&fp=chrome#%E5%8F%B0%E6%B9%BE%7C%40ripaojiedian
 anytls://0324fbc29561@a54ge.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
+anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com&fp=chrome#%E5%8F%B0%E6%B9%BE%7C%40ripaojiedian
 anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#%E9%A6%99%E6%B8%AF3%7C%40ripaojiedian
+anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443/?insecure=1&sni=px.ads.linkedin.com#%E5%8F%B0%E6%B9%BE3%7C%40ripaojiedian
