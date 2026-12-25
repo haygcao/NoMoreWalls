@@ -7,7 +7,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 9|@monix_shop8 🇳🇱
+- name: '9|@monix_shop8 '
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 171.22.183.158
@@ -29,14 +29,11 @@ proxies:
   sni: 171.22.183.158
   tls: false
   type: hysteria2
-- name: 9|@meliproxyy
-  obfs: salamander
-  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
-  password: '1798449136'
-  port: 443
-  server: 84.38.185.57
-  skip-cert-verify: true
-  sni: us3.lumacache.com
+- name: 9|@VPsave
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  port: 33000
+  server: 134.65.224.86
+  sni: hy1.kipfel.dev
   tls: false
   type: hysteria2
 - name: 9|97@v2ray_configs_pools
@@ -134,14 +131,14 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '9|@meliproxyy #1'
+- name: 9|250578 | ⚡️Telegram = t.me/SOS...
   obfs: salamander
-  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
-  password: Vpndanger
-  port: 443
-  server: 45.38.19.76
-  skip-cert-verify: true
-  sni: www.bing.com
+  obfs-password: b42d90fa667942aebc734d60
+  password: b42d90fa667942aebc734d60
+  port: 20000
+  server: 159.13.55.48
+  skip-cert-verify: false
+  sni: hy2-au2.whuiy.xyz
   tls: false
   type: hysteria2
 - name: 9|@KAFING_2
@@ -510,30 +507,6 @@ proxies:
   type: anytls
   udp: true
 - flow: xtls-rprx-vision
-  name: 11,12|香港2|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.246
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
-- name: 11,12|香港|@ripaojiedian
-  network: tcp
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 36778
-  server: 177.2.20.83
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: trojan
-  udp: true
-- flow: xtls-rprx-vision
   name: 11,12|新加坡|@ripaojiedian
   network: tcp
   port: 443
@@ -549,40 +522,49 @@ proxies:
   udp: true
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
 - flow: xtls-rprx-vision
-  name: 11,12|韩国|@ripaojiedian
+  name: 11,12|日本6|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.16
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+  server: 172.81.96.29
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6
+  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
 - flow: xtls-rprx-vision
-  name: 11,12|马来西亚|@ripaojiedian
+  name: 11,12|香港|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
-    short-id: 8bf0455972fa9141
-  server: 104.233.251.175
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.79
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: false
   type: vless
   udp: true
-  uuid: f5c27034-2bb1-4ed4-852f-807376286b78
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+- client-fingerprint: random
+  name: 11|🇰🇷 韩国|@ripaojiedian
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 36779
+  server: 177.2.20.245
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 11|🇺🇸 美国4|@ripaojiedian
-  port: 1270
-  server: 176.116.35.17
+  name: 11|🇸🇬 新加坡|@ripaojiedian 2
+  port: 11371
+  server: 91.124.168.6
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -590,11 +572,70 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 11|🇺🇸 美国5|@ripaojiedian
+  name: 11|🇸🇬 新加坡2|@ripaojiedian
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 216.122.186.45
+  server: 91.124.168.9
   type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 11,12|新加坡3|@ripaojiedian
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 91.124.168.7
+  servername: cloudflare.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 11|🇺🇸 美国4|@ripaojiedian
+  port: 11371
+  server: 188.208.49.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 11,12|美国5|@ripaojiedian
+  network: tcp
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
+  skip-cert-verify: true
+  sni: qwec35.sadmartini.com
+  type: trojan
+  udp: true
+- flow: xtls-rprx-vision
+  name: 11,12|美国6|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  server: 137.175.6.35
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
+- name: 11|🇭🇰 香港2|@ripaojiedian
+  password: f3153267-c42e-44fc-ae94-b625701af006
+  port: 35754
+  server: 177.2.20.245
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
   udp: true
 - flow: ''
   name: 12|日本3|@ripaojiedian
@@ -758,10 +799,20 @@ proxies:
     path: '%2Fws'
 - alterId: 0
   cipher: auto
+  name: '12|新加坡|@ripaojiedian #1'
+  network: tcp
+  port: '11371'
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 12|美国4|@ripaojiedian
   network: tcp
-  port: '1270'
-  server: 176.116.35.17
+  port: '11371'
+  server: 188.208.49.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
