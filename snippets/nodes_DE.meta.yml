@@ -1,4 +1,17 @@
 proxies:
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 12|德国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: u2PdzKen_5-t9FgXTEMyNTWEEjbVYDeBsWCTJxrZjhs
+    short-id: 4258ff6011769b10
+  server: 46.28.69.209
+  servername: www.ubuntu.com
+  tls: false
+  type: vless
+  uuid: f129b529-b45c-4c42-887f-9c311e157b5d
 - name: 13|DE_speednode_0003
   port: 443
   server: 159.69.94.125

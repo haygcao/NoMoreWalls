@@ -109,7 +109,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 11,12|美国6|@ripaojiedian
+  name: 11|🇺🇸 美国6|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -119,7 +119,7 @@ proxies:
   servername: www.apple.com
   skip-cert-verify: true
   tfo: false
-  tls: false
+  tls: true
   type: vless
   udp: true
   uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
@@ -136,23 +136,6 @@ proxies:
   tls: false
   type: vless
   uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: '%2Fws'
-- client-fingerprint: chrome
-  flow: ''
-  name: 12|美国3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  server: 172.235.32.253
-  servername: itunes.apple.com
-  tls: false
-  type: vless
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -180,13 +163,13 @@ proxies:
   network: ws
   port: 443
   reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  server: 172.236.241.130
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
+  server: 172.235.50.209
   servername: itunes.apple.com
   tls: false
   type: vless
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -196,11 +179,24 @@ proxies:
   name: 12|美国4|@ripaojiedian
   network: tcp
   port: '11371'
-  server: 188.208.49.15
+  server: 188.208.49.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 12|美国6|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  server: 137.175.6.36
+  servername: www.apple.com
+  tls: false
+  type: vless
+  uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
 - name: 13|US_speednode_0170
   port: 443
   server: 172.64.69.89
