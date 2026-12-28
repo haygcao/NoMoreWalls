@@ -69,5 +69,5 @@ vless://1fc77a9a-def5-4dd1-8700-d588f630190a@140.174.60.5:443?allowInsecure=0&sn
 vless://0c537c79-8bf2-450b-a713-6cbe938df91c@108.181.14.35:443?allowInsecure=0&sni=www.cloudflare.com&fp=chrome&security=tls#13%7CUS_speednode_0187
 vless://111023e9-68bf-40e9-bcf5-e2bcdaa87688@prsv.space.done.s-keno.ru:443?allowInsecure=0&sni=prsv.space.done.s-keno.ru&alpn=h2%2Chttp/1.1&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#13%7CUS_speednode_0273
 anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@hk-1.fzvip1.com:24200/?insecure=1&sni=www.lamer.com.sg&fp=chrome#%E6%96%B0%E5%8A%A0%E5%9D%A12%7C%40ripaojiedian
-anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24160/?insecure=1&sni=www.mihoyo.com&fp=chrome#%E6%97%A5%E6%9C%AC5%7C%40ripaojiedian
 anytls://47f74d8a-31f4-40fa-bea1-7a4643fd77ca@177.2.20.241:36779/?insecure=1&sni=www.lamer.com&fp=random#%E9%9F%A9%E5%9B%BD2%7C%40ripaojiedian
+anytls://bd596c57-76fe-4da7-8832-4fa46c67d02d@jp-1.fzvip1.com:24160/?insecure=1&sni=www.mihoyo.com&fp=chrome#%E6%97%A5%E6%9C%AC5%7C%40ripaojiedian
