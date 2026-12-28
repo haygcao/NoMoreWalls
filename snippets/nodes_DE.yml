@@ -1,1 +1,8 @@
-proxies: []
+proxies:
+- cipher: aes-256-gcm
+  name: 11|🇩🇪 德国|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.145
+  type: ss
+  udp: true

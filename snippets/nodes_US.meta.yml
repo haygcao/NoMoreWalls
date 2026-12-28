@@ -28,26 +28,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  name: 11|🇺🇸 美国3|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
-    short-id: ac184496
-  server: 172.235.32.253
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
   name: 11|🇺🇸 美国|@ripaojiedian
   network: ws
   port: 443
@@ -67,37 +47,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- client-fingerprint: chrome
-  name: 11|🇺🇸 美国2|@ripaojiedian
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
-    short-id: 51ecfe9e
-  server: 172.236.241.130
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- alterId: 0
-  cipher: auto
-  name: 11|🇺🇸 美国4|@ripaojiedian
-  port: 11371
-  server: 188.208.49.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 11,12|美国5|@ripaojiedian
   network: tcp
   password: fa44af33-4a12-4967-838a-23cbf2c1b21f
@@ -108,21 +57,56 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 11|🇺🇸 美国6|@ripaojiedian
-  network: tcp
+  name: 11|🇺🇸 美国2|@ripaojiedian
+  network: ws
   port: 443
   reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-  server: 137.175.6.35
-  servername: www.apple.com
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
+  server: 172.235.50.209
+  servername: itunes.apple.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: 11|🇺🇸 美国3|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
+    short-id: 9ff1b261
+  server: 172.233.137.94
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- alterId: 0
+  cipher: auto
+  name: 11|🇺🇸 美国4|@ripaojiedian
+  port: 1270
+  server: 173.232.186.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: ''
   name: 12|美国1|@ripaojiedian
@@ -174,29 +158,33 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
+- client-fingerprint: chrome
+  flow: ''
+  name: 12|美国3|@ripaojiedian
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
+    short-id: 9ff1b261
+  server: 172.233.137.94
+  servername: itunes.apple.com
+  tls: false
+  type: vless
+  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: '%2Fws'
 - alterId: 0
   cipher: auto
   name: 12|美国4|@ripaojiedian
   network: tcp
-  port: '11371'
-  server: 188.208.49.6
+  port: '1270'
+  server: 173.232.186.35
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 12|美国6|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-  server: 137.175.6.36
-  servername: www.apple.com
-  tls: false
-  type: vless
-  uuid: b21ad2f4-9e4e-4258-80de-5c862cd612c5
 - name: 13|US_speednode_0170
   port: 443
   server: 172.64.69.89
