@@ -4,16 +4,6 @@ proxies:
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
   password: frRpTvTxsCwm4vWGz88LMgoe
   port: 21401
-  server: 51.254.243.107
-  skip-cert-verify: false
-  sni: eu1.px.enzonic.com
-  tls: false
-  type: hysteria2
-- name: '9|@WallWeb Enzonic 🇫🇷 France Rou... #1'
-  obfs: salamander
-  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
-  password: frRpTvTxsCwm4vWGz88LMgoe
-  port: 21401
   server: eu1.px.enzonic.com
   skip-cert-verify: false
   sni: eu1.px.enzonic.com

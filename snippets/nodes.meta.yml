@@ -1,13 +1,5 @@
 proxies:
-- name: 8|🇰🇷253614 | ⚡️Telegram = t.me/S...
-  password: f6207505171a5f7e7cb36ae9
-  port: 443
-  server: 158.180.78.108
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- name: 8|139909 | ⚡️Telegram = t.me/SOS...
+- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -15,11 +7,18 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #1'
+- name: '9|@OutlineReleasedKey #2'
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
   sni: 91.211.27.231
+  tls: false
+  type: hysteria2
+- name: '9|@OutlineReleasedKey #1'
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  port: 42848
+  server: 91.211.27.231
+  skip-cert-verify: true
   tls: false
   type: hysteria2
 - name: '9|@monix_shop8 '
@@ -57,7 +56,7 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #2'
+- name: '9|@OutlineReleasedKey #3'
   password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
   port: 37447
   server: 31.56.184.37
@@ -142,6 +141,29 @@ proxies:
   sni: nl.nobelchat.ru
   tls: false
   type: hysteria2
+- name: 9|253837 | ️Telegram = t.me/SOSk...
+  password: OD6gGbGU9a
+  port: 443
+  server: 195.133.24.124
+  sni: hys26.wba-pn.ru
+  tls: false
+  type: hysteria2
+- name: 9|253838 | ⚡️Telegram = t.me/SOS...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.162
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
+- name: 9|🇬🇧253839 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.163
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
 - name: 9|@prrofile_purple | ViP ⚡
   obfs: salamander
   obfs-password: Telegram@vpnjey
@@ -150,6 +172,15 @@ proxies:
   server: 179.61.138.145
   skip-cert-verify: false
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 9|🇪253746 | ⚡️Telegram = t.me/SO...
+  obfs: salamander
+  obfs-password: 8be36a5c88bb383fc519239c2bb92bba
+  password: ae35dcfe-cc95-4f17-bcf6-e402a36fc3af
+  port: 8443
+  server: 79.98.37.253
+  sni: vpn-rating.space
   tls: false
   type: hysteria2
 - name: 9|@KAFING_2
@@ -172,7 +203,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #3'
+- name: '9|@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -180,7 +211,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #4'
+- name: '9|@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 23.82.99.162
@@ -188,7 +219,7 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #5'
+- name: '9|@OutlineReleasedKey #6'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
@@ -212,7 +243,7 @@ proxies:
   sni: www.microsoft.com
   tls: false
   type: hysteria2
-- name: 9|@WallWeb Enzonic 🇫🇷 France Rou...
+- name: 9|@WallWeb Enzonic 🇷 France Roub...
   obfs: salamander
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
   password: frRpTvTxsCwm4vWGz88LMgoe
@@ -222,7 +253,7 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: '9|@WallWeb Enzonic 🇫🇷 France Rou... #1'
+- name: 9|@WallWeb Enzonic 🇫🇷 France Rou...
   obfs: salamander
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
   password: frRpTvTxsCwm4vWGz88LMgoe

@@ -1,4 +1,12 @@
 proxies:
+- name: 9|🇬🇧253839 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.163
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 11,12|英国|@ripaojiedian
