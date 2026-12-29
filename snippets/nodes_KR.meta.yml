@@ -1,4 +1,20 @@
 proxies:
+- name: 8|🇰🇷253614 | ⚡️Telegram = t.me/S...
+  password: f6207505171a5f7e7cb36ae9
+  port: 443
+  server: 158.180.78.108
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: 9|🇰KR-@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 3.38.97.5
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 11,12|韩国|@ripaojiedian
