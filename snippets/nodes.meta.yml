@@ -1,15 +1,5 @@
 proxies:
-- name: 8,9|vpnbaz
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  skip-cert-verify: false
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
-- name: 8|139909 | ⚡️Telegram = t.me/SOS...
+- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -78,6 +68,16 @@ proxies:
   sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
+- name: 9|vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  skip-cert-verify: false
+  sni: 31.76.27.151
+  tls: false
+  type: hysteria2
 - name: 9|Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
@@ -96,6 +96,14 @@ proxies:
   server: 128.140.7.223
   skip-cert-verify: false
   sni: dash.mahdighofran.xyz
+  tls: false
+  type: hysteria2
+- name: 9|🇸SG-@VPNine1
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 46.137.197.140
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: false
   type: hysteria2
 - name: 9|🚹100@v2ray_configs_pools
@@ -167,12 +175,20 @@ proxies:
 - name: '9|@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
+  server: 209.50.228.248
+  skip-cert-verify: true
+  sni: ma2.freeguard.org
+  tls: false
+  type: hysteria2
+- name: '9|@OutlineReleasedKey #6'
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
   server: 23.82.99.162
   skip-cert-verify: true
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #6'
+- name: '9|@OutlineReleasedKey #7'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
@@ -216,52 +232,12 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: 9|254010 | ⚡️Telegram = t.me/SOS...
+- name: 9|@meliproxyy
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
   password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
   port: 47751
   server: 172.233.38.91
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254012 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.94
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254045 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.235.164.147
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254053 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.235.182.106
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  tls: false
-  type: hysteria2
-- name: 9|🇳🇱254046 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.239.237.61
   skip-cert-verify: true
   sni: api.push.apple.com
   tls: false

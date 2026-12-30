@@ -1,14 +1,4 @@
 proxies:
-- name: 8,9|vpnbaz
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  skip-cert-verify: false
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   name: 11|🇩🇪 德国|@ripaojiedian
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
