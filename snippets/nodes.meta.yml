@@ -1,5 +1,15 @@
 proxies:
-- name: 8|🇺🇸139909 | ⚡️Telegram = t.me/S...
+- name: 8,9|vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  skip-cert-verify: false
+  sni: 31.76.27.151
+  tls: false
+  type: hysteria2
+- name: 8|139909 | ⚡️Telegram = t.me/SOS...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
   server: 54.213.89.22
@@ -68,16 +78,6 @@ proxies:
   sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
-- name: 9|vpnbaz
-  obfs: salamander
-  obfs-password: 141bykif4148rtll
-  password: 5wnfo81jw35128k0
-  port: 48295
-  server: 31.76.27.151
-  skip-cert-verify: false
-  sni: 31.76.27.151
-  tls: false
-  type: hysteria2
 - name: 9|Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
@@ -126,30 +126,7 @@ proxies:
   sni: nl.nobelchat.ru
   tls: false
   type: hysteria2
-- name: 9|253837 | ️Telegram = t.me/SOSk...
-  password: OD6gGbGU9a
-  port: 443
-  server: 195.133.24.124
-  sni: hys26.wba-pn.ru
-  tls: false
-  type: hysteria2
-- name: 9|253838 | ⚡️Telegram = t.me/SOS...
-  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
-  port: 8443
-  server: 205.237.109.162
-  skip-cert-verify: true
-  sni: hopp-netherland-new.dynuddns.net
-  tls: false
-  type: hysteria2
-- name: 9|🇬🇧253839 | ⚡️Telegram = t.me/S...
-  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
-  port: 8443
-  server: 205.237.109.163
-  skip-cert-verify: true
-  sni: hopp-netherland-new.dynuddns.net
-  tls: false
-  type: hysteria2
-- name: 9|@prrofile_purple | ViP ⚡
+- name: '9|@prrofile_purple | ViP '
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -219,16 +196,6 @@ proxies:
   sni: www.microsoft.com
   tls: false
   type: hysteria2
-- name: 9|ᴇ  = @xxᴇᴛ
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  port: 5010
-  server: 152.32.254.68
-  skip-cert-verify: true
-  sni: 152.32.254.68
-  tls: false
-  type: hysteria2
 - name: 9|@WallWeb Enzonic  France Rouba...
   obfs: salamander
   obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
@@ -249,12 +216,52 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: 9|@meliproxyy
+- name: 9|254010 | ⚡️Telegram = t.me/SOS...
   obfs: salamander
   obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
   password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
   port: 47751
   server: 172.233.38.91
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  tls: false
+  type: hysteria2
+- name: 9|🇳🇱254012 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.233.38.94
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  tls: false
+  type: hysteria2
+- name: 9|🇳🇱254045 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.235.164.147
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  tls: false
+  type: hysteria2
+- name: 9|🇳🇱254053 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.235.182.106
+  skip-cert-verify: true
+  sni: api.push.apple.com
+  tls: false
+  type: hysteria2
+- name: 9|🇳🇱254046 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  port: 47751
+  server: 172.239.237.61
   skip-cert-verify: true
   sni: api.push.apple.com
   tls: false
