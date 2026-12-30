@@ -1,33 +1,11 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 11,12|德国2|@ripaojiedian
-  network: tcp
+- cipher: chacha20-ietf-poly1305
+  name: 11|🇩🇪 德国|@ripaojiedian
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
-  reality-opts:
-    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
-    short-id: ed01ae834922b965
-  server: 47.254.173.61
-  servername: www.ubuntu.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
+  server: a-3f5364904830.cuivert.ir
+  type: ss
   udp: true
-  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 11,12|德国|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
 - name: 13|DE_speednode_0003
   port: 443
   server: 159.69.94.125

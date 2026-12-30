@@ -1,38 +1,25 @@
 proxies:
-- name: 11,12|美国5|@ripaojiedian
-  network: tcp
-  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  port: 22301
-  server: 38.106.19.247
-  skip-cert-verify: true
-  sni: qwec35.sadmartini.com
-  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 11|🇭🇰 香港|@ripaojiedian
+  password: '428873705822'
+  port: 30341
+  server: 34.150.88.71
+  type: ss
   udp: true
-- name: 11|🇹🇼 台湾2|@ripaojiedian
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 11|🇸🇬 新加坡|@ripaojiedian
+  password: '428873705822'
+  port: 30341
+  server: 172.104.52.204
+  type: ss
   udp: true
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: /images
-- name: 12|台湾2|@ripaojiedian
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+- cipher: chacha20-ietf-poly1305
+  name: 11|🇩🇪 德国|@ripaojiedian
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: '%2Fimages'
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
 - name: 13|JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

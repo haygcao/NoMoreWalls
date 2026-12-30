@@ -1,17 +1,11 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 11,12|新加坡|@ripaojiedian
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
+- cipher: chacha20-ietf-poly1305
+  name: 11|🇸🇬 新加坡|@ripaojiedian
+  password: '!!str 428873705822'
+  port: 30341
+  server: 172.104.52.204
+  type: ss
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 11,12|新加坡2|@ripaojiedian
@@ -27,34 +21,7 @@ proxies:
   tls: false
   type: vless
   udp: true
-  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
-- name: 11|🇸🇬 新加坡3|@ripaojiedian
-  network: ws
-  port: 20499
-  server: 129.150.32.12
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  ws-opts:
-    headers:
-      Host: 129.150.32.12
-    path: /
-    v2ray-http-upgrade: false
-- flow: ''
-  name: 12|新加坡3|@ripaojiedian
-  network: ws
-  port: 20499
-  server: 129.150.32.12
-  tls: false
-  type: vless
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  ws-opts:
-    headers:
-      Host: 129.150.32.12
-    path: '%2F'
+  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
 - name: 13|SG_speednode_0125
   port: 443
   server: 185.250.38.137
