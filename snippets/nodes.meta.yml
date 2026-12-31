@@ -7,7 +7,7 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #2'
+- name: 9|@OutlineReleasedKey
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
@@ -149,7 +149,7 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #3'
+- name: '9|@OutlineReleasedKey #2'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 103.97.91.17
@@ -157,7 +157,7 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #4'
+- name: '9|@OutlineReleasedKey #3'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 209.50.228.248
@@ -165,7 +165,7 @@ proxies:
   sni: ma2.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #5'
+- name: '9|@OutlineReleasedKey #4'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 23.82.99.162
@@ -173,14 +173,14 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #6'
+- name: '9|@OutlineReleasedKey #5'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
   server: 51.81.87.73
   sni: rs6.freeguard.org
   tls: false
   type: hysteria2
-- name: '9|@OutlineReleasedKey #7'
+- name: '9|@OutlineReleasedKey #6'
   password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
   server: promo.betust.net
@@ -215,16 +215,6 @@ proxies:
   server: eu1.px.enzonic.com
   skip-cert-verify: false
   sni: eu1.px.enzonic.com
-  tls: false
-  type: hysteria2
-- name: 9|@meliproxyy
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  port: 47751
-  server: 172.233.38.91
-  skip-cert-verify: true
-  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - name: '9|@confiig_hub #1'
@@ -275,6 +265,15 @@ proxies:
   server: 179.61.138.145
   skip-cert-verify: true
   sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 9|254686 | ⚡Telegram = t.me/SOSk...
+  obfs: salamander
+  obfs-password: bstvav34c52yyiry
+  password: vn6ur865fuguzrhm
+  port: 10646
+  server: 156.231.116.252
+  sni: 156.231.116.252
   tls: false
   type: hysteria2
 - name: '9|Telegram@vpnjey #8'
