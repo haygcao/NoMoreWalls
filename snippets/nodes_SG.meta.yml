@@ -1,20 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 11,12|新加坡|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  server: 107.149.188.208
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
 - name: 13|SG_speednode_0125
   port: 443
   server: 185.250.38.137
