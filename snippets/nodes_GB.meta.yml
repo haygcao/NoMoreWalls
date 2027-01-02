@@ -1,1 +1,33 @@
-proxies: []
+proxies:
+- client-fingerprint: chrome
+  name: 11|🇬🇧 英国|@ripaojiedian
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: /api
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: ''
+  name: '12|🇬🇧 英国|@ripaojiedian #1'
+  network: ws
+  port: 7443
+  server: 201.24.113.15
+  servername: rockdash113.argonaft2.online
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  ws-opts:
+    headers:
+      Host: rockdash113.argonaft2.online
+    path: '%2Fapi'
